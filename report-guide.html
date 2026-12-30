@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading the test report</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.6 system-ui, sans-serif; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; }
+  h1, h2 { line-height: 1.25; }
+  h2 { margin-top: 2rem; }
+  code { font-family: ui-monospace, Menlo, monospace; background: #8883; padding: .1em .35em; border-radius: 4px; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { text-align: left; vertical-align: top; padding: .5rem .5rem .5rem 0; border-bottom: 1px solid #8886; }
+</style>
+</head>
+<body>
+<h1>Reading the test report</h1>
+<p>This is a guide, not a set of results. Playwright writes the actual report to <code>playwright-report/</code> each time the tests run, replacing the previous one.</p>
+
+<h2>Open the report</h2>
+<ol>
+  <li>Run the tests: <code>npm test</code></li>
+  <li>Open the report: <code>npm run report</code></li>
+</ol>
+
+<h2>What the statuses mean</h2>
+<table>
+  <tr><th>Status</th><th>Meaning</th></tr>
+  <tr><td>Passed</td><td>Every assertion in the test succeeded.</td></tr>
+  <tr><td>Failed</td><td>An assertion or action failed, or the test timed out.</td></tr>
+  <tr><td>Flaky</td><td>The test failed, then passed on a retry. Retries are on only when the <code>CI</code> environment variable is set.</td></tr>
+  <tr><td>Skipped</td><td>The test did not run.</td></tr>
+</table>
+<p>Each scenario runs once, in Chromium.</p>
+
+<h2>Investigate a failure</h2>
+<ol>
+  <li>Filter the list to <strong>Failed</strong> and open the test.</li>
+  <li>Read the error, which shows the expected and received values and the line that failed.</li>
+  <li>Check the screenshot, taken at the moment of failure.</li>
+  <li>Open the trace to step through each action with page snapshots, network requests and console output.</li>
+</ol>
+</body>
+</html>

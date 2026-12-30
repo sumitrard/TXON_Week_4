@@ -1,0 +1,19 @@
+{
+  "name": "web_ui_test_automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "End-to-end UI tests for saucedemo.com using Playwright and the Page Object Model",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "dotenv": "^18.0.10"
+  }
+}
